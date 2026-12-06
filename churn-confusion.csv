@@ -1,0 +1,4 @@
+model,true_negative,false_positive,false_negative,true_positive
+logistic_regression,743,292,83,291
+decision_tree,749,286,89,285
+random_forest,796,239,101,273
